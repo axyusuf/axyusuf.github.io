@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yusuf Gök — AI-Assisted Product Developer</title>
-<meta name="description" content="Portfolio of Yusuf Gök — AI-assisted product developer. 9 SaaS & automation products shipped solo, from idea to production.">
+<title>Yusuf Gök — AI Application Developer</title>
+<meta name="description" content="Portfolio of Yusuf Gök — AI application developer. 20+ web, mobile and automation products built solo, from idea to production: LLM apps, SaaS, Expo mobile apps and self-running video pipelines.">
 <meta name="theme-color" content="#0b1220">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
   --text:#e8eef7;--muted:#94a3b8;--border:#1e293b;--accent:#2dd4bf;
   --font:'Plus Jakarta Sans',sans-serif;
   /* category accents */
-  --c-pqc:#a78bfa;--c-ai:#38bdf8;--c-automation:#fb923c;--c-saas:#f472b6;--c-quantum:#facc15;
+  --c-pqc:#a78bfa;--c-ai:#38bdf8;--c-automation:#fb923c;--c-saas:#f472b6;--c-quantum:#facc15;--c-mobile:#34d399;
   --nav-h:60px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -100,7 +100,17 @@ section{padding:60px 0;scroll-margin-top:var(--nav-h)}
 .tech{margin-top:14px;padding-top:12px;border-top:1px solid var(--border);font-size:11.5px;font-weight:600;color:var(--accent);opacity:.9}
 /* category color mapping */
 .cat-pqc{--cat:var(--c-pqc)}.cat-ai{--cat:var(--c-ai)}.cat-automation{--cat:var(--c-automation)}
-.cat-saas{--cat:var(--c-saas)}.cat-quantum{--cat:var(--c-quantum)}
+.cat-saas{--cat:var(--c-saas)}.cat-quantum{--cat:var(--c-quantum)}.cat-mobile{--cat:var(--c-mobile)}
+.tag.soon{background:rgba(250,204,21,.12);color:#facc15;border-color:rgba(250,204,21,.35)}
+.card .repo{margin-top:10px;font-size:12px;font-weight:600;display:flex;gap:12px;flex-wrap:wrap}
+.card .repo a{color:var(--muted);transition:color .15s}
+.card .repo a:hover{color:var(--accent)}
+.group-title{font-size:15px;font-weight:700;color:var(--text);margin:34px 0 14px;display:flex;align-items:center;gap:10px}
+.group-title.first{margin-top:0}
+.group-title::after{content:"";flex:1;height:1px;background:var(--border)}
+.others{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;list-style:none}
+.others li{background:var(--bg-2);border:1px solid var(--border);border-radius:12px;padding:14px 16px;font-size:13px;color:var(--muted)}
+.others li strong{color:var(--text);display:block;font-size:14px;margin-bottom:3px}
 
 /* Skills */
 .skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
@@ -200,16 +210,16 @@ footer a:hover{color:var(--accent)}
   <div class="container">
     <span class="badge"><span class="dot"></span> Available for work · Siirt, Türkiye</span>
     <h1>Yusuf Gök</h1>
-    <div class="role">AI-Assisted Product Developer — SaaS &amp; Automation</div>
-    <p class="lead">Final-year Computer Engineering student (Siirt University, Türkiye). I take products from idea to production with AI-assisted development: I define requirements, design the architecture, direct AI-generated code, test, deploy, and operate services 24/7.</p>
+    <div class="role">AI Application Developer — LLM apps · Web · Mobile · Automation</div>
+    <p class="lead">I build AI-powered web, mobile and automation products end to end, from idea to production. Since 2025 I have built 20+ projects, including a voice-based AI English tutor, an LLM-driven local-SEO SaaS, and an animation channel that produces and publishes its own videos every day. I work with Python (FastAPI) and JavaScript/TypeScript (Node.js, React, Next.js, React Native) and design Supabase/PostgreSQL data models with RLS. My focus is using LLMs reliably in production: model fallback chains, output validation, cost caps and human-in-the-loop approval.</p>
     <div class="links">
       <a class="btn primary" href="mailto:bgook333@gmail.com">Contact me</a>
       <a class="btn ghost" href="https://github.com/axyusuf" target="_blank" rel="noopener">GitHub — axyusuf</a>
-      <a class="btn ghost" href="https://trendtopic.vercel.app" target="_blank" rel="noopener">Live product: TrendTopic</a>
+      <a class="btn ghost" href="#projects">See projects</a>
     </div>
     <div class="stats">
-      <div class="stat"><div class="num" data-sayac="9">9</div><div class="label">Products shipped solo</div></div>
-      <div class="stat"><div class="num">24/7</div><div class="label">Production services operated</div></div>
+      <div class="stat"><div class="num" data-sayac="20" data-son="+">20+</div><div class="label">Projects built solo</div></div>
+      <div class="stat"><div class="num" data-sayac="3">3</div><div class="label">Live products &amp; channels</div></div>
       <div class="stat"><div class="num" data-sayac="2">2</div><div class="label">Certificates (n8n · Prompt Eng.)</div></div>
     </div>
   </div>
@@ -219,58 +229,80 @@ footer a:hover{color:var(--accent)}
   <div class="container">
     <div class="section-title reveal">Portfolio</div>
     <div class="section-sub reveal">Selected Projects</div>
+
+    <div class="group-title first reveal">AI products</div>
     <div class="grid">
+      <div class="card reveal cat-mobile">
+        <div class="top"><h3>Talkova</h3><span class="tag soon">App Store soon</span></div>
+        <p>AI English conversation tutor for iOS &amp; Android: voice and text chat with an AI tutor, pronunciation scoring, a CEFR A1–C2 placement test and AI guidance that adapts to the learner's level. 12 units, vocabulary cards and a reader that shows pronunciation and meaning under each word. Speech recognition runs on-device with whisper.cpp and on the server with Groq; the API server is live on EAS Hosting. 51 unit tests.</p>
+        <div class="tech">Expo SDK 58 · React Native · TypeScript · Expo API Routes · OpenRouter · Groq STT · Zustand</div>
+        <div class="repo"><a href="https://github.com/axyusuf/talkova" target="_blank" rel="noopener">GitHub →</a></div>
+      </div>
+      <div class="card reveal cat-saas">
+        <div class="top"><h3>Yakında</h3><span class="tag">SaaS · Web + Mobile</span></div>
+        <p>Local-SEO autopilot for small businesses: grid tracking that measures a business's Google Maps rank neighbourhood by neighbourhood, plus competitor analysis. An LLM drafts Turkish review replies (1–3 star reviews always need human approval) and monthly business posts. Monthly API budget cap, IP rate limiting, a background worker and an RLS-protected Supabase schema; the mobile app uses the same API with Bearer tokens. 57 tests + Playwright end-to-end tests.</p>
+        <div class="tech">Next.js 16 · React 19 · TypeScript · Supabase · Expo · OpenRouter · DataForSEO · Tailwind</div>
+        <div class="repo"><a href="https://github.com/axyusuf/yakinda" target="_blank" rel="noopener">GitHub →</a></div>
+      </div>
+      <div class="card reveal cat-automation">
+        <div class="top"><h3>Spektra</h3><span class="tag live"><a href="https://youtube.com/@spektra-r8i" target="_blank" rel="noopener">Live</a></span></div>
+        <p>A self-running animation channel. A scheduled end-to-end pipeline runs every day: an LLM writes the script, edge-tts voices it with word timestamps, the LLM writes each scene as React/SVG code and Remotion renders the video. AI reviews a 48-frame contact sheet and fixes issues, then the video is published through the YouTube Data API. 3D physics-race Shorts use a cannon-es simulation and three.js.</p>
+        <div class="tech">Python · Remotion · three.js · edge-tts · YouTube Data API · Claude Code CLI</div>
+        <div class="repo"><a href="https://github.com/axyusuf/spektra" target="_blank" rel="noopener">GitHub →</a><a href="https://youtube.com/@spektra-r8i" target="_blank" rel="noopener">YouTube →</a></div>
+      </div>
+      <div class="card reveal cat-mobile">
+        <div class="top"><h3>AÖF ROTA</h3><span class="tag">Mobile · AI</span></div>
+        <p>AI study assistant for open-education students: an AI tutor running on a Supabase Edge Function (OpenRouter model chain), a timed exam simulator, Leitner flashcards, an automatic study plan and statistics. 35 tests.</p>
+        <div class="tech">Expo SDK 58 · React Native · TypeScript · Supabase Edge Functions · OpenRouter</div>
+        <div class="repo"><a href="https://github.com/axyusuf/aof-rota" target="_blank" rel="noopener">GitHub →</a></div>
+      </div>
+      <div class="card reveal cat-saas">
+        <div class="top"><h3>ResumeFlow</h3><span class="tag live"><a href="https://cv-builder-coral-nine.vercel.app" target="_blank" rel="noopener">Live</a></span></div>
+        <p>AI-assisted CV builder: 10 templates, live A4 preview, smart multi-page splitting, drag-and-drop and an AI writing assistant. The free/premium limit is enforced in the database with RLS; the Stripe webhook is ready.</p>
+        <div class="tech">Next.js 16 · React 19 · Supabase (Auth + RLS) · OpenRouter · Vercel</div>
+        <div class="repo"><a href="https://cv-builder-coral-nine.vercel.app" target="_blank" rel="noopener">Open app →</a></div>
+      </div>
       <div class="card reveal cat-ai">
         <div class="top"><h3>TrendTopic</h3><span class="tag live"><a href="https://trendtopic.vercel.app" target="_blank" rel="noopener">Live</a></span></div>
-        <p>AEO/GEO directory that turns businesses into sources AI assistants can recommend: schema.org/JSON-LD + FAQPage + llms.txt generation, Stripe subscriptions, free/Pro plans.</p>
+        <p>AEO/GEO directory of business pages that AI assistants can recommend: schema.org/JSON-LD, FAQPage and llms.txt generation, AI content generation, Stripe subscriptions and free/Pro plans.</p>
         <div class="tech">Next.js 16 · React 19 · Supabase · Stripe · Vercel</div>
+        <div class="repo"><a href="https://github.com/axyusuf/trend_topic" target="_blank" rel="noopener">GitHub →</a><a href="https://trendtopic.vercel.app" target="_blank" rel="noopener">Open app →</a></div>
       </div>
-      <div class="card reveal cat-pqc">
-        <div class="top"><h3>MuhasebeVault</h3><span class="tag">PQC</span></div>
-        <p>Quantum-resistant archive vault for accountants: AES-256-GCM + Shamir 3-of-5 key splitting + ML-KEM-768 envelope + ML-DSA-65 signatures; 2-of-3 approved unsealing, forensic reports. 8 crypto + 20 e2e tests.</p>
-        <div class="tech">Next.js 16 · TypeScript · SQLite · @noble/post-quantum</div>
-      </div>
-      <div class="card reveal cat-pqc">
-        <div class="top"><h3>KGMP</h3><span class="tag">PQC</span></div>
-        <p>Inheritance-security SaaS that seals wills with the same post-quantum core; multi-party approval protocol for notary, lawyer, and family.</p>
-        <div class="tech">Next.js · Post-Quantum Crypto · Legal-tech</div>
-      </div>
-      <div class="card reveal cat-automation">
-        <div class="top"><h3>WC2026 Shorts</h3><span class="tag">Automation</span></div>
-        <p>Fully automated YouTube Shorts factory: nightly LLM script → fact check → neural TTS → Remotion render → ffmpeg QA → scheduled upload. $0 operating cost; ~5K views in the first 4 days.</p>
-        <div class="tech">Node.js · Remotion · ffmpeg · YouTube API</div>
-      </div>
+    </div>
+
+    <div class="group-title reveal">Python, FastAPI &amp; automation</div>
+    <div class="grid">
       <div class="card reveal cat-ai">
-        <div class="top"><h3>MedBrief</h3><span class="tag">AI</span></div>
-        <p>Documentation assistant that converts scattered medical reports into standardized summaries, flags out-of-range lab values, and drafts plain-language explanations for patients.</p>
-        <div class="tech">Node.js · OpenRouter LLM · PDF/image parsing</div>
-      </div>
-      <div class="card reveal cat-ai">
-        <div class="top"><h3>EmlakBot</h3><span class="tag">AI</span></div>
-        <p>Multi-tenant WhatsApp lead-capture + mini CRM for real-estate agents: an AI bot qualifies customers 24/7; Excel export, reminders, customizable bot tone.</p>
+        <div class="top"><h3>EmlakBot</h3><span class="tag">AI · Multi-tenant</span></div>
+        <p>WhatsApp AI lead bot + mini CRM for real-estate agents: the bot qualifies leads 24/7, with reminders, Excel export and an adjustable bot tone.</p>
         <div class="tech">Python · FastAPI · WhatsApp Cloud API · SQLite</div>
-      </div>
-      <div class="card reveal cat-automation">
-        <div class="top"><h3>Fiyat Radar</h3><span class="tag">Automation</span></div>
-        <p>B2B competitor price &amp; stock tracker for Trendyol / Hepsiburada / Amazon TR: TLS-fingerprint bypass, stealth Playwright fallback, captcha cooldown strategy, self-healing watchdog.</p>
-        <div class="tech">Node.js · SQLite · Playwright</div>
+        <div class="repo"><a href="https://github.com/axyusuf/emlakbot" target="_blank" rel="noopener">GitHub →</a></div>
       </div>
       <div class="card reveal cat-quantum">
         <div class="top"><h3>Quantum Scheduler</h3><span class="tag">Quantum</span></div>
-        <p>Hybrid system that solves job-shop scheduling with quantum QAOA (permutation-encoded QUBO) and classical brute force, then compares results.</p>
+        <p>Hybrid system that solves job-shop scheduling with quantum QAOA (permutation-encoded QUBO) and classical brute force, then compares the results. Runs behind an API with an asynchronous job queue.</p>
         <div class="tech">Python · Qiskit · FastAPI · Celery/Redis · Streamlit</div>
-      </div>
-      <div class="card reveal cat-saas">
-        <div class="top"><h3>Spin360</h3><span class="tag">SaaS</span></div>
-        <p>E-commerce SaaS that generates an AI turntable video from a single product photo and extracts 72 angles for a drag-to-rotate 360° product viewer; credit-subscription model.</p>
-        <div class="tech">Next.js · TypeScript · AI image-video pipeline</div>
+        <div class="repo"><a href="https://github.com/axyusuf/quantum-scheduler" target="_blank" rel="noopener">GitHub →</a></div>
       </div>
       <div class="card reveal cat-automation">
-        <div class="top"><h3>OutreachAI</h3><span class="tag">Automation</span></div>
-        <p>OSM-based lead generation + AI-personalized cold-email panel (100 emails/day) that runs the sales pipeline for my own products, with conversion analysis.</p>
-        <div class="tech">Node.js · OSM Overpass · SMTP · LLM personalization</div>
+        <div class="top"><h3>WC2026 Shorts</h3><span class="tag">Automation</span></div>
+        <p>Automated YouTube Shorts factory that runs every night: LLM script, fact check, neural TTS, Remotion render, ffmpeg quality check and scheduled upload. $0 operating cost; the channel reached ~5K views in its first 4 days.</p>
+        <div class="tech">Node.js · Remotion · ffmpeg · YouTube Data API</div>
+        <div class="repo"><a href="https://github.com/axyusuf/wc2026-shorts" target="_blank" rel="noopener">GitHub →</a></div>
       </div>
     </div>
+
+    <div class="group-title reveal">Other projects</div>
+    <ul class="others">
+      <li class="reveal"><strong>MuhasebeVault &amp; KGMP</strong>Accounting archive and will sealing with post-quantum cryptography (ML-KEM-768, ML-DSA-65, AES-256-GCM, Shamir 3-of-5) and multi-party approved unsealing. Extensive crypto and end-to-end tests. <a href="https://github.com/axyusuf/muhasebevault" target="_blank" rel="noopener">GitHub →</a></li>
+      <li class="reveal"><strong>Life Series</strong>Mobile app that turns friend groups into consistent AI characters for personal series. Expo, Fastify API, Supabase (RLS) and shared Zod schemas; 123 unit + 40 live tests.</li>
+      <li class="reveal"><strong>MarginGuard</strong>Shopify abandoned-cart coupon app that protects profit margins; 192 tests.</li>
+      <li class="reveal"><strong>MedBrief</strong>LLM documentation assistant that turns medical reports into standardized summaries and flags out-of-range lab values (Node.js, OpenRouter). <a href="https://github.com/axyusuf/medbrief-rapor-asistani" target="_blank" rel="noopener">GitHub →</a></li>
+      <li class="reveal"><strong>Fiyat Radar</strong>Competitor price &amp; stock tracking on Trendyol, Hepsiburada and Amazon TR, built on Playwright with a self-healing watchdog. <a href="https://github.com/axyusuf/fiyat-radar" target="_blank" rel="noopener">GitHub →</a></li>
+      <li class="reveal"><strong>SME automations</strong>WhatsApp appointment assistant, Trendyol wrong-deduction detector and an e-invoice/PDF reader for accountants.</li>
+      <li class="reveal"><strong>Mobile games</strong>Işıltı and Kuduz Alarmı (React Native Skia + Reanimated) and the Kuantum Ligi quiz game. <a href="https://github.com/axyusuf/isilti-oyun" target="_blank" rel="noopener">GitHub →</a></li>
+      <li class="reveal"><strong>Spin360</strong>E-commerce SaaS that turns one product photo into an AI turntable video and a drag-to-rotate 360° viewer. <a href="https://github.com/axyusuf/spin360" target="_blank" rel="noopener">GitHub →</a></li>
+    </ul>
   </div>
 </section>
 
@@ -279,12 +311,14 @@ footer a:hover{color:var(--accent)}
     <div class="section-title reveal">Capabilities</div>
     <div class="section-sub reveal">Technical Skills</div>
     <div class="skills">
-      <div class="skill reveal"><h4>AI-Assisted Development</h4><p>End-to-end product development with AI coding agents, prompt engineering (certified), testing/deployment, LLM integration.</p></div>
-      <div class="skill reveal"><h4>Automation</h4><p>n8n (certified), workflow orchestration, CRM integrations, Playwright, Windows watchdogs &amp; services.</p></div>
-      <div class="skill reveal"><h4>Architecture &amp; Platforms</h4><p>FastAPI, Next.js, Supabase/Postgres (RLS), SQLite, Vercel — architecture, API and data-model design.</p></div>
-      <div class="skill reveal"><h4>Programming</h4><p>Python and JavaScript at reading, editing, and debugging level; SQL.</p></div>
-      <div class="skill reveal"><h4>Security</h4><p>NIST post-quantum (ML-KEM-768, ML-DSA-65), AES-256-GCM, Shamir secret sharing, DPAPI, secret hygiene.</p></div>
-      <div class="skill reveal"><h4>Integrations</h4><p>Stripe, WhatsApp Cloud API, YouTube Data API, Vapi, Telegram, SMTP.</p></div>
+      <div class="skill reveal"><h4>Programming</h4><p>Python, JavaScript, TypeScript, SQL (good working level).</p></div>
+      <div class="skill reveal"><h4>AI / LLM</h4><p>LLM application development, prompt engineering (certified), OpenRouter and Claude integration, model fallback chains, JSON output validation, AI agents (Claude Code, MCP tools).</p></div>
+      <div class="skill reveal"><h4>Voice &amp; Media AI</h4><p>Speech-to-text (whisper.cpp, faster-whisper, Groq), text-to-speech (edge-tts with word timestamps), programmatic video with Remotion.</p></div>
+      <div class="skill reveal"><h4>Backend</h4><p>FastAPI, Node.js, Fastify, REST API design, Celery/Redis, queue &amp; worker architecture, scheduled jobs.</p></div>
+      <div class="skill reveal"><h4>Frontend &amp; Mobile</h4><p>React 19, Next.js 16 (App Router), Tailwind CSS, React Native / Expo SDK 58, three.js.</p></div>
+      <div class="skill reveal"><h4>Data &amp; Infrastructure</h4><p>Supabase (PostgreSQL, Auth, RLS, Edge Functions, pg_cron), SQLite, Vercel, EAS, Git/GitHub.</p></div>
+      <div class="skill reveal"><h4>Automation &amp; Integrations</h4><p>n8n (certified), Playwright, YouTube Data API, WhatsApp Cloud API, Stripe, Telegram, Vapi.</p></div>
+      <div class="skill reveal"><h4>Testing &amp; Security</h4><p>Vitest, Jest, Playwright end-to-end tests, access-control tests, secret scanning, post-quantum cryptography.</p></div>
     </div>
   </div>
 </section>
@@ -292,16 +326,8 @@ footer a:hover{color:var(--accent)}
 <section id="certs">
   <div class="container">
     <div class="section-title reveal">Credentials</div>
-    <div class="section-sub reveal">Education &amp; Certificates</div>
+    <div class="section-sub reveal">Certificates &amp; Languages</div>
     <div class="certs">
-      <div class="cert reveal">
-        <div class="rozet">🎓</div>
-        <div>
-          <h4>B.Sc. Computer Engineering (final year)</h4>
-          <div class="verici">Siirt University — ongoing</div>
-          <p>Focus on building real products alongside coursework: 9 shipped SaaS &amp; automation projects.</p>
-        </div>
-      </div>
       <div class="cert reveal">
         <div class="rozet">⚙️</div>
         <div>
@@ -315,7 +341,15 @@ footer a:hover{color:var(--accent)}
         <div>
           <h4>AI &amp; Prompt Engineering Certificate</h4>
           <div class="verici">Applied prompt engineering</div>
-          <p>Directing LLMs for production work: spec-driven generation, evaluation, and iteration.</p>
+          <p>Verification: <code>ICCW-2026-12558</code></p>
+        </div>
+      </div>
+      <div class="cert reveal">
+        <div class="rozet">🌐</div>
+        <div>
+          <h4>Languages</h4>
+          <div class="verici">Turkish — native</div>
+          <p>English — technical reading level (code, API documentation, error messages).</p>
         </div>
       </div>
     </div>
@@ -392,7 +426,7 @@ footer a:hover{color:var(--accent)}
       function adim(t){
         if(t0 === null) t0 = t;
         var oran = Math.min((t - t0) / 900, 1);
-        el.textContent = Math.round(hedef * (1 - Math.pow(1 - oran, 3)));
+        el.textContent = Math.round(hedef * (1 - Math.pow(1 - oran, 3))) + (oran >= 1 ? (el.getAttribute('data-son') || '') : '');
         if(oran < 1) requestAnimationFrame(adim);
       }
       requestAnimationFrame(adim);
